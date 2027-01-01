@@ -1,0 +1,5 @@
+n = int(input('digite um numero: '))
+print('o numero digitado foi {}'.format(n))
+print('dobro: {}'.format(n*2))
+print('triplo: {}'.format(n*3))
+print('raiz: {:.2f}'.format(n**(1/2)))
