@@ -29,3 +29,9 @@ while continuar:
     if op == 'n':
         continuar = False
         print('saindo...')
+    else:
+        i = 1
+        soma = 0
+        maior = 0
+        menor = 0
+        termo_1_menor = True
